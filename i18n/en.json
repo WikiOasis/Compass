@@ -95,6 +95,7 @@
 	"compass-table-wiki": "Wiki name",
 	"randomwiki": "Redirect to a random wiki",
 	"randomwiki-header": "Choose a category and language below and on submission, you will redirected to a random wiki which meets the criteria selected.",
+	"randomwiki-nomatch": "No wiki matches the selected parameters.",
 	"randomwiki-parameters": "Select parameters",
 	"right-compass-curate": "Curate the highlighted wikis on Special:Compass"
 }

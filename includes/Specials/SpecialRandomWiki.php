@@ -4,6 +4,7 @@ namespace WikiOasis\Compass\Specials;
 
 use MediaWiki\HTMLForm\HTMLForm;
 use MediaWiki\SpecialPage\SpecialPage;
+use MediaWiki\Status\Status;
 use Miraheze\CreateWiki\Services\CreateWikiDatabaseUtils;
 use Miraheze\CreateWiki\Services\CreateWikiValidator;
 use stdClass;
@@ -68,16 +69,21 @@ class SpecialRandomWiki extends SpecialPage {
 			->show();
 	}
 
-	public function redirectWiki( array $formData ): void {
+	public function redirectWiki( array $formData ): bool|Status {
 		$randomWiki = $this->getRandomWiki(
 			$formData['state'] ?? '',
 			$formData['category'],
 			$formData['language']
 		);
 
+		if ( !$randomWiki ) {
+			return Status::newFatal( 'randomwiki-nomatch' );
+		}
+
 		$url = $randomWiki->wiki_url ?:
 			$this->validator->getValidUrl( $randomWiki->wiki_dbname );
 		$this->getOutput()->redirect( $url );
+		return true;
 	}
 
 	private function getRandomWiki(

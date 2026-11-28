@@ -95,6 +95,7 @@
 	"compass-table-wiki": "Label for 'Wiki Name'",
 	"randomwiki": "Page title for Special:RandomWiki",
 	"randomwiki-header": "Information text under legend header informing users what the page does.",
+	"randomwiki-nomatch": "Error shown on Special:RandomWiki when no wiki matches the selected parameters.",
 	"randomwiki-parameters": "Legend header in Special:RandomWiki asking users to insert parameters for their search.",
 	"right-compass-curate": "{{doc-right|compass-curate}}"
 }
