@@ -96,5 +96,6 @@
 	"randomwiki": "Redirect to a random wiki",
 	"randomwiki-header": "Choose a category and language below and on submission, you will redirected to a random wiki which meets the criteria selected.",
 	"randomwiki-parameters": "Select parameters",
+	"randomwiki-nowikifound": "No wiki matches the selected criteria. Please try a different category or language.",
 	"right-compass-curate": "Curate the highlighted wikis on Special:Compass"
 }
